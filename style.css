@@ -1,0 +1,110 @@
+/* Custom non-tailwind logic CSS */
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    /* Fallback background color layered under the mesh gradient */
+    background-color: #FFF0F5; 
+    overflow: hidden; /* Prevent scrolling during transitions */
+}
+
+.animate-float-slow {
+    animation: float 20s infinite ease-in-out alternate;
+}
+
+.animate-float-medium {
+    animation: float 15s infinite ease-in-out alternate-reverse;
+}
+
+.animate-float-fast {
+    animation: float 10s infinite ease-in-out alternate;
+}
+
+@keyframes float {
+    0% { transform: translateY(0) scale(1) translateX(0) rotate(0deg); }
+    50% { transform: translateY(-30px) scale(1.05) translateX(15px) rotate(5deg); }
+    100% { transform: translateY(15px) scale(0.95) translateX(-15px) rotate(-5deg); }
+}
+
+.screen {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(20px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.screen.active {
+    opacity: 1;
+    pointer-events: all;
+    transform: translateY(0);
+}
+
+#scratch-canvas {
+    cursor: pointer;
+    transition: opacity 0.5s ease;
+}
+
+.flower svg {
+    filter: drop-shadow(0 4px 6px rgba(229, 115, 153, 0.3));
+}
+
+/* Glassmorphism utility for reveal container */
+.glass-reveal {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Keep 1:1 ratio in fullscreen - black bars on top/bottom */
+#local-video:-webkit-full-screen {
+    width: 100vmin !important;
+    height: 100vmin !important;
+    max-width: 100vmin !important;
+    object-fit: contain;
+    margin: auto;
+    background: black;
+}
+#local-video:fullscreen {
+    width: 100vmin !important;
+    height: 100vmin !important;
+    max-width: 100vmin !important;
+    object-fit: contain;
+    margin: auto;
+    background: black;
+}
+
+/* Custom fullscreen overlay */
+#video-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0,0,0,0.92);
+    justify-content: center;
+    align-items: center;
+}
+#video-overlay.active {
+    display: flex;
+}
+#video-overlay video {
+    width: 88vmin;
+    height: 88vmin;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 0 60px rgba(229,115,153,0.5);
+    border: 3px solid rgba(249,168,197,0.5);
+}
+#video-overlay-close {
+    position: absolute;
+    top: 20px;
+    right: 24px;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    line-height: 1;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+#video-overlay-close:hover { opacity: 1; }

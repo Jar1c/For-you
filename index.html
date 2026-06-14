@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Love You</title>
+    <!-- Elegant Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind-config.js?v=5"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body class="bg-blush-50 text-blush-700 font-sans min-h-screen flex justify-center items-center relative selection:bg-blush-200 overflow-hidden">
+    
+    <!-- Coded Pink Aesthetic Background -->
+    <div class="absolute inset-0 z-[-3] bg-gradient-to-br from-[#FFF0F5] via-[#FFE4E1] to-[#FFC0CB] opacity-80"></div>
+    
+    <!-- Floating Background Decor -->
+    <div class="absolute inset-0 z-[-2] pointer-events-none overflow-hidden">
+        <!-- Flower 1 -->
+        <div class="absolute top-[10%] left-[10%] opacity-40 animate-float-slow">
+            <svg viewBox="0 0 100 100" class="w-32 h-32 fill-blush-300">
+                <path d="M50 15 C 30 5, 10 25, 25 45 C 5 50, 5 70, 25 75 C 20 95, 40 105, 50 85 C 60 105, 80 95, 75 75 C 95 70, 95 50, 75 45 C 90 25, 70 5, 50 15 Z" />
+            </svg>
+        </div>
+        <!-- Teddy Bear 1 -->
+        <div class="absolute top-[20%] right-[15%] opacity-30 animate-float-fast" style="animation-delay: -3s;">
+            <svg viewBox="0 0 100 100" class="w-24 h-24 fill-blush-400">
+                <circle cx="30" cy="25" r="15" />
+                <circle cx="70" cy="25" r="15" />
+                <circle cx="50" cy="45" r="30" />
+                <ellipse cx="50" cy="55" rx="15" ry="10" fill="#FFF0F5" opacity="0.8"/>
+                <circle cx="50" cy="52" r="4" fill="#8A5263" opacity="0.8"/>
+                <circle cx="38" cy="40" r="3" fill="#8A5263" opacity="0.8"/>
+                <circle cx="62" cy="40" r="3" fill="#8A5263" opacity="0.8"/>
+            </svg>
+        </div>
+        <!-- Flower 2 -->
+        <div class="absolute top-[60%] left-[80%] opacity-50 animate-float-medium" style="animation-delay: -2s;">
+            <svg viewBox="0 0 100 100" class="w-48 h-48 fill-blush-200">
+                <path d="M50 15 C 30 5, 10 25, 25 45 C 5 50, 5 70, 25 75 C 20 95, 40 105, 50 85 C 60 105, 80 95, 75 75 C 95 70, 95 50, 75 45 C 90 25, 70 5, 50 15 Z" />
+            </svg>
+        </div>
+        <!-- Teddy Bear 2 -->
+        <div class="absolute top-[75%] left-[15%] opacity-30 animate-float-slow" style="animation-delay: -5s; transform: rotate(-15deg);">
+            <svg viewBox="0 0 100 100" class="w-32 h-32 fill-blush-300">
+                <circle cx="30" cy="25" r="15" />
+                <circle cx="70" cy="25" r="15" />
+                <circle cx="50" cy="45" r="30" />
+                <ellipse cx="50" cy="55" rx="15" ry="10" fill="#FFF0F5" opacity="0.8"/>
+                <circle cx="50" cy="52" r="4" fill="#8A5263" opacity="0.8"/>
+                <circle cx="38" cy="40" r="3" fill="#8A5263" opacity="0.8"/>
+                <circle cx="62" cy="40" r="3" fill="#8A5263" opacity="0.8"/>
+            </svg>
+        </div>
+        <!-- Flower 3 -->
+        <div class="absolute -top-10 left-[50%] opacity-20 animate-float-medium" style="animation-delay: -4s;">
+            <svg viewBox="0 0 100 100" class="w-56 h-56 fill-blush-400">
+                <path d="M50 15 C 30 5, 10 25, 25 45 C 5 50, 5 70, 25 75 C 20 95, 40 105, 50 85 C 60 105, 80 95, 75 75 C 95 70, 95 50, 75 45 C 90 25, 70 5, 50 15 Z" />
+            </svg>
+        </div>
+        <!-- Teddy Bear 3 -->
+        <div class="absolute bottom-[5%] right-[40%] opacity-20 animate-float-fast" style="animation-delay: -1s; transform: rotate(10deg);">
+            <svg viewBox="0 0 100 100" class="w-40 h-40 fill-blush-400">
+                <circle cx="30" cy="25" r="15" />
+                <circle cx="70" cy="25" r="15" />
+                <circle cx="50" cy="45" r="30" />
+                <ellipse cx="50" cy="55" rx="15" ry="10" fill="#FFF0F5" opacity="0.8"/>
+                <circle cx="50" cy="52" r="4" fill="#8A5263" opacity="0.8"/>
+                <circle cx="38" cy="40" r="3" fill="#8A5263" opacity="0.8"/>
+                <circle cx="62" cy="40" r="3" fill="#8A5263" opacity="0.8"/>
+            </svg>
+        </div>
+    </div>
+
+    <div id="app" class="relative w-full h-screen max-w-2xl mx-auto flex flex-col justify-center items-center px-4">
+        
+        <!-- Screen 1: Intro -->
+        <section id="screen-intro" class="screen active absolute inset-0 flex flex-col justify-center items-center text-center">
+            <h1 class="font-serif text-5xl md:text-7xl text-blush-400 mb-8 tracking-wide font-semibold drop-shadow-sm">I Love You</h1>
+            <button onclick="goToScreen('screen-scratch')" class="bg-blush-400 hover:bg-blush-500 text-white font-medium py-3 px-10 rounded-full shadow-[0_4px_15px_rgba(229,115,153,0.3)] hover:shadow-[0_6px_20px_rgba(229,115,153,0.4)] transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 uppercase tracking-wider">
+                Click Me
+            </button>
+        </section>
+
+        <!-- Screen 2: Scratch Card -->
+        <section id="screen-scratch" class="screen absolute inset-0 flex flex-col justify-center items-center text-center">
+            <h2 class="font-serif italic text-4xl md:text-5xl text-blush-500 mb-8 font-light tracking-widest drop-shadow-sm">Scratch my heart...</h2>
+            
+            <div class="relative w-[300px] h-[300px] mt-2">
+                <!-- Hidden Content behind canvas -->
+                <div class="absolute inset-0 z-10 flex justify-center items-center glass-reveal rounded-[30px] shadow-inner">
+                    <button id="btn-scratch-next" onclick="goToScreen('screen-flowers'); triggerFlowers();" class="opacity-0 pointer-events-none transition-opacity duration-1000 bg-blush-400 hover:bg-blush-500 text-white font-medium py-3 px-10 rounded-full shadow-[0_4px_15px_rgba(229,115,153,0.3)] transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 uppercase tracking-wider">
+                        Click Me
+                    </button>
+                </div>
+                <!-- Canvas -->
+                <canvas id="scratch-canvas" width="300" height="300" class="absolute inset-0 z-20 w-full h-full"></canvas>
+            </div>
+        </section>
+
+        <!-- Screen 3: Flowers -->
+        <section id="screen-flowers" class="screen absolute inset-0 flex flex-col justify-center items-center text-center">
+            <div id="flower-container" class="relative w-full h-[300px] mb-8 flex justify-center items-center">
+                <!-- SVG Flowers injected via JS -->
+            </div>
+            <button id="btn-flower-next" onclick="goToScreen('screen-video')" class="opacity-0 pointer-events-none transition-opacity duration-1000 bg-blush-400 hover:bg-blush-500 text-white font-medium py-3 px-10 rounded-full shadow-[0_4px_15px_rgba(229,115,153,0.3)] transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 uppercase tracking-wider mt-4">
+                Click Me
+            </button>
+        </section>
+
+        <!-- Screen 4: Video -->
+        <section id="screen-video" class="screen absolute inset-0 flex flex-col justify-center items-center text-center px-4 w-full">
+            <h2 class="font-serif italic text-3xl md:text-4xl text-blush-700 mb-8 font-normal">For You</h2>
+            <!-- 1:1 square container for local video -->
+            <div style="position:relative; width: min(340px, 88vw); aspect-ratio: 1/1; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(229,115,153,0.35); border: 4px solid rgba(249,168,197,0.5);">
+                <video
+                    id="local-video"
+                    src="For you.mp4"
+                    controls
+                    playsinline
+                    disablePictureInPicture
+                    controlsList="nodownload nofullscreen"
+                    style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    Your browser does not support the video tag.
+                </video>
+                <!-- Custom expand/fullscreen button -->
+                <button onclick="openVideoOverlay()" title="Expand"
+                    style="position:absolute; bottom:10px; right:10px; background:rgba(0,0,0,0.45); border:none; border-radius:8px; padding:5px 8px; cursor:pointer; color:white; font-size:1rem; line-height:1;">
+                    ⛶
+                </button>
+            </div>
+        </section>
+
+        <!-- Custom fullscreen overlay (keeps 1:1 ratio) -->
+        <div id="video-overlay" onclick="closeVideoOverlay()">
+            <span id="video-overlay-close" onclick="closeVideoOverlay()">✕</span>
+            <video
+                id="overlay-video"
+                src="For you.mp4"
+                controls
+                playsinline
+                disablePictureInPicture
+                controlsList="nodownload nofullscreen"
+                style="width:88vmin; height:88vmin; object-fit:cover; border-radius:20px; box-shadow:0 0 60px rgba(229,115,153,0.5); border:3px solid rgba(249,168,197,0.5);">
+            </video>
+        </div>
+        
+    </div>
+
+    <!-- Application Logic -->
+    <script src="script.js?v=5"></script>
+</body>
+</html>
